@@ -6,6 +6,7 @@ I build fast, zero-knowledge browser applications, client-side utility suites, a
 
 - 🌐 **Live Platform:** [toolenix.com](https://toolenix.com) — *Free, 100% Client-Side Browser Tools*
 - 🕵️ **Latest Security Project:** [Hidden Chat](https://hidden-chaat.netlify.app/) ([Source Code](https://github.com/mrabr381/Hidden-Chat))
+- 🎬 **Creator Growth Tools:** Free, local-first tools for YouTube creators — sponsor kits, channel diagnosis, comment triage and more, all with live demos below.
 - 📍 **Location:** Punjab, Pakistan
 - ✍️ **Creative Side:** Urdu Poetry under the pen name **AbuBakar Hadi (ابوبکر ہادیؔ)**
 
@@ -32,7 +33,7 @@ A single-page progressive web app (PWA) for zero-knowledge real-time chat and em
 
 ---
 
-### 🧰 Free Browser Tools — 8 live tools, no sign-up
+### 🧰 Free Browser Tools — live tools, no sign-up
 
 Every tool below runs entirely in your browser: nothing is uploaded, nothing is tracked. Click one and use it right now.
 
@@ -49,7 +50,7 @@ Every tool below runs entirely in your browser: nothing is uploaded, nothing is 
 
 ---
 
-### 🎬 Free Creator Tools — 13 open-source projects
+### 🎬 Free Creator Tools — open-source projects
 
 Every project below is free, runs on your own machine, and needs no paid API key for its core job. One line each — click a demo to see it working.
 
@@ -68,6 +69,16 @@ Every project below is free, runs on your own machine, and needs no paid API key
 | [creator-mcp-server](https://github.com/mrabr381/creator-mcp-server) | Give Claude Code and Cursor creator tools: outliers, titles, SEO checks | [Repo](https://github.com/mrabr381/creator-mcp-server) |
 | [local-pdf-ai](https://github.com/mrabr381/local-pdf-ai) | Ask questions about your PDFs — answers with page citations, fully local | [Live demo](https://mrabr381.github.io/local-pdf-ai/demo/) |
 | [free-call-agent-pipeline](https://github.com/mrabr381/free-call-agent-pipeline) | Run your own AI phone receptionist — free open-source framework, no lock-in | [Live demo](https://mrabr381.github.io/free-call-agent-pipeline/demo/) |
+| [creator-sponsor-kit](https://github.com/mrabr381/creator-sponsor-kit) | Media kit, sponsor rate card and pitch emails from your channel stats | [Live tool](https://mrabr381.github.io/creator-sponsor-kit/) |
+| [youtube-claim-shield](https://github.com/mrabr381/youtube-claim-shield) | Prepare monetization appeals with an originality evidence log and risk checks | [Live tool](https://mrabr381.github.io/youtube-claim-shield/) |
+| [youtube-channel-doctor](https://github.com/mrabr381/youtube-channel-doctor) | Diagnose packaging, hook, topic or traffic problems from your Studio CSVs | [Live tool](https://mrabr381.github.io/youtube-channel-doctor/) |
+| [youtube-comment-triage](https://github.com/mrabr381/youtube-comment-triage) | Turn a comment pile into a priority queue with reply drafts and video ideas | [Live tool](https://mrabr381.github.io/youtube-comment-triage/) |
+| [youtube-upload-pack-studio](https://github.com/mrabr381/youtube-upload-pack-studio) | Transcript in, upload pack out — chapters, tags, pinned comment, preflight checks | [Live tool](https://mrabr381.github.io/youtube-upload-pack-studio/) |
+| [youtube-localization-pack](https://github.com/mrabr381/youtube-localization-pack) | Launch videos in new languages — localized titles, thumbnails and subtitle QA | [Live tool](https://mrabr381.github.io/youtube-localization-pack/) |
+| [podcast-guest-kit](https://github.com/mrabr381/podcast-guest-kit) | Podcast guest outreach — fit scores, pitch angles, emails and follow-up tracker | [Live tool](https://mrabr381.github.io/podcast-guest-kit/) |
+| [youtube-back-catalog-revival](https://github.com/mrabr381/youtube-back-catalog-revival) | Find which old videos deserve a refresh, with a fix brief for each | [Live tool](https://mrabr381.github.io/youtube-back-catalog-revival/) |
+| [youtube-livestream-runbook](https://github.com/mrabr381/youtube-livestream-runbook) | Plan the stream, then mine the chat log for clip moments | [Live tool](https://mrabr381.github.io/youtube-livestream-runbook/) |
+| [youtube-hook-lab](https://github.com/mrabr381/youtube-hook-lab) | Audit your first 30 seconds against the title promise — flags and stronger openings | [Live tool](https://mrabr381.github.io/youtube-hook-lab/) |
 
 #### 🤖 AI Agents & Developer Utilities
 - **[Youtube-Automation-Agent](https://github.com/mrabr381/Youtube-Automation-Agent):** End-to-end autonomous Python pipeline for YouTube content generation, packaging, and daily publishing workflows.
