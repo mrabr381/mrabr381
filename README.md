@@ -5,7 +5,7 @@
 I build fast, zero-knowledge browser applications, client-side utility suites, and autonomous AI workflows. My focus is simple: **software should respect user privacy, run directly on your device whenever possible, and solve real problems without friction.**
 
 - 🌐 **Live Platform:** [toolenix.com](https://toolenix.com) — *Free, 100% Client-Side Browser Tools*
-- 🕵️ **Latest Security Project:** [Hidden Chat](https://hidden-chaat.netlify.app/) ([Source Code](https://github.com/mrabr381/Hidden-Chat))
+- 🕵️ **Latest Security Project:** [Hidden Chat](https://get-hidden-chat.netlify.app/) ([Source Code](https://github.com/mrabr381/Hidden-Chat))
 - 🎬 **Creator Growth Tools:** Free, local-first tools for YouTube creators — sponsor kits, channel diagnosis, comment triage and more, all with live demos below.
 - 📍 **Location:** Punjab, Pakistan
 - ✍️ **Creative Side:** Urdu Poetry under the pen name **AbuBakar Hadi (ابوبکر ہادیؔ)**
@@ -25,7 +25,7 @@ A comprehensive suite of **100% client-side browser utilities and statutory calc
 - **E-Commerce, Audio/Media & Daily Productivity:** Creator margin calculators, audio utilities, unit converters, and live word/keyword density analyzers.
 
 #### 2. 🕵️ [Hidden Chat — Zero-Knowledge Steganography & Encrypted Messenger](https://github.com/mrabr381/Hidden-Chat)
-🔗 **Live Demo:** [hidden-chaat.netlify.app](https://hidden-chaat.netlify.app/)
+🔗 **Live Demo:** [get-hidden-chat.netlify.app](https://get-hidden-chat.netlify.app/)
 A single-page progressive web app (PWA) for zero-knowledge real-time chat and emoji/image steganography.
 - **Cryptographic Stack:** Web Crypto API (`PBKDF2` with 210,000 iterations + `AES-256-GCM`), custom `ZSG4` bit-stream scrambling, and WhatsApp-safe zero-width Unicode encoding.
 - **Image-in-Image Steganography:** Hides encrypted payloads inside ordinary carrier photos via HTML5 Canvas Least Significant Bit (LSB) pixel injection.
@@ -101,7 +101,7 @@ Every project below is free, runs on your own machine, and needs no paid API key
 
 ### 📫 Connect With Me
 - 🌍 **Explore Toolenix:** [https://toolenix.com](https://toolenix.com)
-- 🔐 **Try Hidden Chat:** [https://hidden-chaat.netlify.app/](https://hidden-chaat.netlify.app/)
+- 🔐 **Try Hidden Chat:** [https://get-hidden-chat.netlify.app/](https://get-hidden-chat.netlify.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/muhammad-abubakar-azam](https://www.linkedin.com/in/muhammad-abubakar-azam)
 - 🐦 **X:** [@toolenix](https://x.com/toolenix)
 - 💻 **GitHub:** [github.com/mrabr381](https://github.com/mrabr381/)
